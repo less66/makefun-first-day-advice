@@ -1,0 +1,1 @@
+# makefun-first-day-advice
